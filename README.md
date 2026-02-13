@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi 👋 I'm Dileepraj
 
-<!--
-**dileeprajg98-blip/dileeprajg98-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Business / Data Analyst  
+📊 Interested in data-driven decision making  
+📚 Currently learning Excel, SQL & Python  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 🔧 Skills
+- MS Excel (Data Analysis, Charts, Pivot Tables)
+- SQL (Basic Queries)
+- Python (Beginner – Data Analysis)
+- Business Analysis Fundamentals
+
+---
+
+## 📂 Projects
+🚧 Projects will be added soon  
+(Currently working on Excel & SQL based analysis projects)
+
+---
+
+## 🎓 Education
+- Commerce Graduate
+
+---
+
+## 📫 Connect with me
+- LinkedIn: (add your link here later)
+
 -->
